@@ -303,6 +303,43 @@
       margin-bottom: 16px;
     }
 
+        .nw {
+      white-space: nowrap;
+    }
+
+    .news-year summary {
+      padding: 6px 0;
+      color: var(--text);
+      cursor: pointer;
+      font-size: 1.05rem;
+      font-weight: 650;
+    }
+
+    .news-year summary::marker {
+      color: var(--accent-dark);
+    }
+
+    .news-year ul {
+      margin: 4px 0 14px 5px;
+      padding: 2px 0 2px 18px;
+      border-left: 2px solid var(--border);
+      list-style: none;
+    }
+
+    .news-year li {
+      margin: 0 0 14px;
+    }
+
+    .news-year li:last-child {
+      margin-bottom: 0;
+    }
+
+    .news-year .details {
+      display: block;
+      margin-top: 2px;
+      font-size: 0.95rem;
+    }
+
     .content-list {
       display: grid;
       gap: 22px;
@@ -540,88 +577,67 @@
 
         <section class="overview-box">
           <h2>Recent News</h2>
+
           <div class="homepage-news">
-            
-  <time class="date" datetime="2026-11">November 2026</time>
-  <p>
-    Accepted to &ldquo;Into the Tank: Research Edition,&rdquo; 2027 AAA
-    Convention (St. Louis, <span class="nw">April 7&ndash;10</span>)
-  </p>
-  <p class="details">
-    <a href="https://uthealthcomm.org/research/health-communication-scholars-program" target="_blank" rel="noopener noreferrer">Health Communication Scholars Program</a>-funded study on message
-    style, trust, and comprehension in older adults with hearing difficulties
-  </p>
-</div>
 
-<div class="homepage-news-item">
-  <time class="date" datetime="2026-11">November 2026</time>
-  <p>
-    First-author poster accepted at the 2027 ARO MidWinter Meeting
-    (San Francisco, <span class="nw">February 5&ndash;10</span>)
-  </p>
-  <p class="details">
-    &ldquo;Conditional Associations Between Digit Recall and Speech-in-Noise
-    Intelligibility,&rdquo; with Dr. Chang Liu
-  </p>
-</div>
+            <details class="news-year" open>
+              <summary>Fall 2026</summary>
+              <ul>
+                <li>
+                  <strong><time datetime="2026-11">November 2026</time>:</strong>
+                  Accepted to &ldquo;Into the Tank: Research Edition,&rdquo; 2027 AAA Convention (St. Louis, <span class="nw">April 7&ndash;10</span>)
+                  <span class="details"><a href="https://uthealthcomm.org/research/health-communication-scholars-program" target="_blank" rel="noopener noreferrer">Health Communication Scholars Program</a>-funded study on message style, trust, and comprehension in older adults with hearing difficulties</span>
+                </li>
+                <li>
+                  <strong><time datetime="2026-11">November 2026</time>:</strong>
+                  First-author poster accepted at the 2027 ARO MidWinter Meeting (San Francisco, <span class="nw">February 5&ndash;10</span>)
+                  <span class="details">&ldquo;Conditional Associations Between Digit Recall and Speech-in-Noise Intelligibility,&rdquo; with Dr. Chang Liu</span>
+                </li>
+                <li>
+                  <strong><time datetime="2026-10">October 2026</time>:</strong>
+                  Awarded a 2027 ARO MidWinter Meeting Travel Award
+                </li>
+              </ul>
+            </details>
 
-<div class="homepage-news-item">
-  <time class="date" datetime="2026-10">October 2026</time>
-  <p>Awarded a 2027 ARO MidWinter Meeting Travel Award</p>
-</div>
+            <details class="news-year">
+              <summary>Earlier in 2026</summary>
+              <ul>
+                <li>
+                  <strong><time datetime="2026-07">July 2026</time>:</strong>
+                  Flash talk at the Cognitive Science Society annual meeting on L2-accented speech perception
+                  <a class="news-link" href="https://cognitivesciencesociety.org/wp-content/uploads/2026/07/Podium-CogSci-2026-program-v106.pdf" target="_blank" rel="noopener noreferrer">Program</a>
+                </li>
+                <li>
+                  <strong><time datetime="2026-07">July 2026</time>:</strong>
+                  2026 Sadanand Singh Memorial Scholarship, American Academy of Audiology Foundation
+                  <a class="news-link" href="https://www.audiology.org/congratulations-to-our-2026-scholarship-recipients/" target="_blank" rel="noopener noreferrer">Announcement</a>
+                </li>
+                <li>
+                  <strong><time datetime="2026-07">July 2026</time>:</strong>
+                  2026 Audiology/Hearing Science Research Travel Award, ASHA
+                  <a class="news-link" href="https://www.asha.org/students/arta-award-recipients/" target="_blank" rel="noopener noreferrer">Award recipients</a>
+                </li>
+                <li>
+                  <strong><time datetime="2026-05">May 2026</time>:</strong>
+                  Systematic review on sleep-dependent consolidation accepted by <em>JSLHR</em>
+                  <a class="news-link" href="https://doi.org/10.1044/2026_JSLHR-26-00061" target="_blank" rel="noopener noreferrer">Paper</a>
+                </li>
+                <li>
+                  <strong><time datetime="2026-03">March 2026</time>:</strong>
+                  Health Communication Scholars Program funding for a study of communication and trust in older adults with hearing loss
+                </li>
+                <li>
+                  <strong><time datetime="2026-02">February 2026</time>:</strong>
+                  2026&ndash;2027 Outstanding Graduate Research Fellowship, UT Austin
+                </li>
+              </ul>
+            </details>
 
-<details class="news-archive">
-  <summary>View earlier news</summary>
+          </div>
+        </section>
 
-  <div class="homepage-news-item">
-    <time class="date" datetime="2026-07">July 2026</time>
-    <p>
-      Flash talk at the Cognitive Science Society annual meeting on
-      L2-accented speech perception
-      <a class="news-link" href="https://cognitivesciencesociety.org/wp-content/uploads/2026/07/Podium-CogSci-2026-program-v106.pdf" target="_blank" rel="noopener noreferrer">Program</a>
-    </p>
-  </div>
-
-  <div class="homepage-news-item">
-    <time class="date" datetime="2026-07">July 2026</time>
-    <p>
-      2026 Sadanand Singh Memorial Scholarship, American Academy of Audiology Foundation
-      <a class="news-link" href="https://www.audiology.org/congratulations-to-our-2026-scholarship-recipients/" target="_blank" rel="noopener noreferrer">Announcement</a>
-    </p>
-  </div>
-
-  <div class="homepage-news-item">
-    <time class="date" datetime="2026-07">July 2026</time>
-    <p>
-      2026 Audiology/Hearing Science Research Travel Award, ASHA
-      <a class="news-link" href="https://www.asha.org/students/arta-award-recipients/" target="_blank" rel="noopener noreferrer">Award recipients</a>
-    </p>
-  </div>
-
-  <div class="homepage-news-item">
-    <time class="date" datetime="2026-05">May 2026</time>
-    <p>
-      Systematic review on sleep-dependent consolidation accepted by <em>JSLHR</em>
-      <a class="news-link" href="https://doi.org/10.1044/2026_JSLHR-26-00061" target="_blank" rel="noopener noreferrer">Paper</a>
-    </p>
-  </div>
-
-  <div class="homepage-news-item">
-    <time class="date" datetime="2026-03">March 2026</time>
-    <p>
-      Health Communication Scholars Program funding for a study of
-      communication and trust in older adults with hearing loss
-    </p>
-  </div>
-
-  <div class="homepage-news-item">
-    <time class="date" datetime="2026-02">February 2026</time>
-    <p>2026&ndash;2027 Outstanding Graduate Research Fellowship, UT Austin</p>
-  </div>
-
-</details>
-      </div>
-</section>
+        
       </div>         <!-- closes .container overview-grid -->
     </div>
                       
