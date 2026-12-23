@@ -110,21 +110,54 @@
     @media (pointer: coarse) {
       nav a, .links a { min-height: 44px; display: flex; align-items: center; }
     }
-  </style>
-  .funding-status {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #bf5700;
-  margin: 4px 0 14px;
-}
-
-.funding-status.completed {
+  .funding-status.completed {
   margin-top: 24px;
   padding-top: 18px;
   border-top: 1px solid #e1e3e5;
 }
+
+.updates li > div {
+  grid-column: 2;
+}
+
+.background > .news {
+  margin-top: 0;
+}
+
+</style>  
+
+<style>
+  .identity .pronunciation {
+    font-size: 12px;
+    margin-bottom: 7px;
+  }
+
+  .identity .pronunciation span {
+    font-size: 14px;
+  }
+
+  .identity .position {
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+
+  .identity .school {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .background > details > summary {
+    font-size: 16px;
+    min-height: 48px;
+  }
+
+  #funding p {
+    font-size: 14px;
+    line-height: 1.55;
+    margin-bottom: 12px;
+  }
+</style>
   
 </head>
 <body>
@@ -201,39 +234,47 @@
           </details>
 
 
-          <details id="funding">
+<details id="funding" class="news" open>
   <summary>Research Funding</summary>
 
-  <h3 class="funding-status">Current &amp; Upcoming</h3>
+  <details open>
+    <summary>Current &amp; Upcoming</summary>
 
-  <p>
-    <a href="https://www.tshfoundation.org/Awards/Research-Grants/Elisabeth-Wiig-Doctoral-Student-Research-Fund">
-      Elisabeth Wiig Doctoral Student Research Grant
-    </a> (Feb. 2027–Feb. 2029)<br>
-    <em>What helps musicians with hearing loss understand speech in noise?
-    The role of memory</em><br>
-    Principal Investigator · Texas Speech-Language-Hearing Foundation · $1,500
-  </p>
+    <p>
+      <a href="https://www.tshfoundation.org/Awards/Research-Grants/Elisabeth-Wiig-Doctoral-Student-Research-Fund">
+        Elisabeth Wiig Doctoral Student Research Grant
+      </a> (Feb. 2027–Feb. 2029)<br>
+      <em>What helps musicians with hearing loss understand speech in noise?
+      The role of memory</em><br>
+      Principal Investigator · Texas Speech-Language-Hearing Foundation · $1,500
+    </p>
 
-  <p>
-    <a href="https://uthealthcomm.org/research/health-communication-scholars-program">
-      Health Communication Scholars Program
-    </a> (Jun. 2026–Jun. 2027)<br>
-    <em>I hear you: Examining communication strategies and settings
-    to strengthen trust and understanding in older adults with hearing loss</em><br>
-    Principal Investigator · Center for Health Communication, UT Austin · $2,500
-  </p>
+    <p>
+      <a href="https://uthealthcomm.org/research/health-communication-scholars-program">
+        Health Communication Scholars Program
+      </a> (Jun. 2026–Jun. 2027)<br>
+      <em>I hear you: Examining communication strategies and settings
+      to strengthen trust and understanding in older adults with hearing loss</em><br>
+      Principal Investigator · Center for Health Communication, UT Austin · $2,500
+    </p>
 
-  <h3 class="funding-status completed">Completed</h3>
+  </details>
 
-  <p>
-    <a href="https://braincognitivesciences.institute.uconn.edu/tag/undergraduate-research-awards/">
-      Undergraduate Summer Research Award
-    </a> (2021–2022)<br>
-    <em>How prior experience shapes accent adaptation</em><br>
-    Principal Investigator · UConn Institute for the Brain and Cognitive Sciences · $5,000
-  </p>
+  <details>
+    <summary>Completed</summary>
+
+    <p>
+      <a href="https://braincognitivesciences.institute.uconn.edu/tag/undergraduate-research-awards/">
+        Undergraduate Summer Research Award
+      </a> (2021–2022)<br>
+      <em>How prior experience shapes accent adaptation</em><br>
+      Principal Investigator · UConn Institute for the Brain and Cognitive Sciences · $5,000
+    </p>
+
+  </details>
+
 </details>
+          
         
         <details class="news" id="education-news">
           <summary id="news-title">Recent News</summary>
@@ -278,8 +319,9 @@
                 <div>I received UT Austin’s 2026–2027 <a href="https://graduate.utexas.edu/funding/fellowships/grad-school/continuing">Outstanding Graduate Research Fellowship</a>.</div>
               </li>
             </ul>
-          </details>
+                    </details>
         </details>
+        </div>
       </section>
 
       <section class="panel" id="publications" aria-labelledby="pub-title">
