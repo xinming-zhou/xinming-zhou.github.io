@@ -1,799 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta
-    name="description"
-    content="Academic website of Xinming Zhou, a Ph.D. student in Speech, Language, and Hearing Sciences at The University of Texas at Austin."
-  >
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xinming Zhou, Ph.D. student at The University of Texas at Austin. Research on speech perception, individual differences, and clinical assessment of speech-in-noise difficulties.">
   <title>Xinming Zhou | Speech, Language, and Hearing Sciences</title>
-
   <style>
     :root {
-      --text: #22262b;
-      --muted: #69727b;
-      --accent: #7b8aa0;
-      --accent-dark: #5a687a;
-      --accent-soft: #f1f3f8;
-      --border: #dde3e8;
-      --background: #ffffff;
-      --section-background: #fafbfc;
-      --max-width: 1020px;
+      --ink: #222d38;
+      --blue: #365e7a;
+      --muted: #596774;
+      --line: #e1e6eb;
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      color: var(--text);
-      background: var(--background);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-      font-size: 16px;
-      line-height: 1.7;
+      background: #fff;
+      color: var(--ink);
+      font: 16px/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     }
-
-    a {
-      color: var(--accent-dark);
-      text-decoration: none;
+    .wrap { width: min(90%, 920px); margin-inline: auto; }
+    a { color: var(--blue); text-underline-offset: 3px; }
+    a:hover { color: #183d58; }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+    h1, h2 { margin: 0; line-height: 1.24; font-weight: 600; letter-spacing: -.025em; }
+    h1 { font-size: clamp(26px, 4vw, 32px); }
+    h1 span { color: var(--muted); font-size: .62em; font-weight: 400; letter-spacing: .025em; white-space: nowrap; }
+    h2 { font-size: 23px; margin-bottom: 13px; }
+    p { margin: 0 0 14px; }
+    header { border-bottom: 1px solid var(--line); }
+    .mast { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 23px 0 19px; }
+    .pronunciation { font-size: 13px; color: var(--muted); letter-spacing: .02em; margin: 4px 0 0; }
+    nav { display: flex; flex-wrap: wrap; gap: 4px clamp(15px, 2.4vw, 28px); font-size: 14px; font-weight: 500; }
+    nav a, h1 a { color: inherit; text-decoration: none; }
+    nav a { padding: 5px 0; border-bottom: 2px solid transparent; }
+    nav a:hover, nav a[aria-current] { color: var(--blue); border-color: currentColor; }
+    .layout { display: grid; grid-template-columns: clamp(180px, 22vw, 210px) minmax(0, 1fr); gap: clamp(34px, 6vw, 68px); padding: 36px 0 42px; }
+    .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1/1.12; object-fit: cover; border-radius: 3px; }
+    .profile { font-size: 14px; line-height: 1.48; color: var(--muted); }
+    .position { margin: 16px 0 8px; }
+    .position strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 3px; }
+    .links { border-top: 1px solid var(--line); list-style: none; padding: 9px 0 0; margin: 0; }
+    .links a { display: flex; align-items: center; gap: 10px; min-height: 32px; text-decoration: none; width: fit-content; }
+    .links a:hover { text-decoration: underline; }
+    .links svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .news { margin-top: 30px; }
+    .news h2 { margin-bottom: 10px; }
+    details { border-top: 1px solid var(--line); }
+    summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 47px; cursor: pointer; list-style: none; font-weight: 600; font-size: 17px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; font-weight: 400; font-size: 20px; color: var(--blue); }
+    details[open] > summary::after { content: "−"; }
+    summary:hover { color: var(--blue); }
+    summary small { color: var(--blue); margin-left: 7px; font-size: 13px; font-weight: 500; }
+    .updates { margin: 0; padding: 0 0 18px; list-style: none; display: grid; gap: 13px; }
+    .updates li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 10px; font-size: 15px; line-height: 1.5; }
+    time { color: var(--muted); font-size: 13px; padding-top: 2px; }
+    .background { margin-top: 24px; font-size: 15px; }
+    .background summary { font-size: 16px; }
+    .background p { margin: 0 0 16px; }
+    .muted { color: var(--muted); }
+    .panel { scroll-margin-top: 20px; }
+    .panel + .panel { margin-top: 26px; }
+    .panel[hidden] { display: none; }
+    .tabs .panel { margin-top: 0; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); text-align: center; padding: 21px 0 30px; font-size: 13px; }
+    @media (max-width: 700px) {
+      .mast { flex-direction: column; align-items: flex-start; gap: 10px; padding: 18px 0 10px; }
+      nav { font-size: 14px; gap: 2px 16px; }
+      .layout { grid-template-columns: 1fr; gap: 26px; padding: 24px 0 32px; }
+      aside { display: grid; grid-template-columns: minmax(95px, 36%) 1fr; align-items: start; gap: 18px; }
+      .portrait { max-width: 175px; }
+      .position { margin-top: 0; }
+      .profile { font-size: 13.5px; }
+      .profile p { margin-bottom: 8px; }
+      .profile br { display: none; }
+      .links { padding-top: 5px; }
+      h2 { font-size: 21px; }
     }
-
-    a:hover,
-    a:focus {
-      text-decoration: underline;
-    }
-
-    a:focus-visible,
-    summary:focus-visible {
-      outline: 3px solid rgba(123, 138, 160, 0.35);
-      outline-offset: 3px;
-    }
-
-    .container {
-      width: min(92%, var(--max-width));
-      margin: 0 auto;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      border-bottom: 1px solid #8b97a8;
-      background: var(--accent);
-      box-shadow: 0 2px 8px rgba(34, 38, 43, 0.06);
-    }
-
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      min-height: 68px;
-    }
-
-    .site-name {
-      color: #ffffff;
-      font-size: 1rem;
-      font-weight: 650;
-      letter-spacing: -0.01em;
-    }
-
-    .site-name:hover,
-    .site-name:focus {
-      color: #ffffff;
-      text-decoration: none;
-      opacity: 0.85;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-size: 0.93rem;
-    }
-
-    nav a {
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    nav a:hover,
-    nav a:focus {
-      color: #ffffff;
-      text-decoration: none;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.7);
-    }
-
-    main {
-      padding-bottom: 72px;
-    }
-
-    .hero {
-      min-height: calc(100vh - 68px);
-      display: flex;
-      align-items: center;
-      padding: 80px 0 72px;
-    }
-
-    .intro-layout {
-      display: grid;
-      grid-template-columns: 220px minmax(0, 600px);
-      gap: 64px;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-    }
-
-    .headshot {
-      width: 220px;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      border: 1px solid var(--border);
-      background: #f3f4f5;
-    }
-
-    h1,
-    h2,
-    h3 {
-      line-height: 1.25;
-    }
-
-    h1 {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 0.3em;
-      margin: 0 0 8px;
-      font-size: clamp(2rem, 5vw, 2.5rem);
-      font-weight: 650;
-      letter-spacing: -0.025em;
-    }
-
-    .chinese-name {
-      color: var(--muted);
-      font-size: 0.65em;
-      font-weight: 380;
-      letter-spacing: 0.02em;
-      white-space: nowrap;
-    }
-
-    .chinese-name::before {
-      content: "· ";
-      color: var(--border);
-      font-weight: 300;
-    }
-
-    .name-pronunciation {
-      margin: -16px 0 24px;
-      color: #9aa3af;
-      font-size: 0.88rem;
-      font-style: italic;
-    }
-
-    .position {
-      margin: 0 0 28px;
-      color: var(--muted);
-      font-size: 1.05rem;
-      line-height: 1.6;
-    }
-
-    .intro-text p {
-      max-width: 580px;
-      margin: 0 0 16px;
-      font-size: 1.02rem;
-    }
-
-    .profile-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 22px;
-      margin-top: 32px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      font-size: 0.95rem;
-    }
-
-    .scroll-cue {
-      display: inline-block;
-      margin-top: 32px;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .scroll-cue:hover,
-    .scroll-cue:focus {
-      color: var(--accent-dark);
-      text-decoration: none;
-    }
-
-    .section-band {
-      scroll-margin-top: 68px;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      background: var(--section-background);
-    }
-
-    .overview-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 54px;
-      padding: 48px 0;
-    }
-
-    .overview-box {
-      min-width: 0;
-    }
-
-    section.content-section {
-      padding: 60px 0 0;
-      scroll-margin-top: 86px;
-    }
-
-    h2 {
-      margin: 0 0 24px;
-      padding-bottom: 10px;
-      border-bottom: 3px solid var(--accent-soft);
-      font-size: 1.45rem;
-      font-weight: 650;
-      letter-spacing: -0.015em;
-    }
-
-    h3 {
-      margin: 0 0 6px;
-      font-size: 1rem;
-    }
-
-    .education-item + .education-item {
-      margin-top: 18px;
-    }
-
-    .education-item p {
-      margin: 0;
-    }
-
-    .homepage-news {
-      display: grid;
-      gap: 16px;
-    }
-
-    .homepage-news-item {
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .homepage-news-item:last-child {
-      border-bottom: 0;
-    }
-
-    .homepage-news-item p {
-      margin: 4px 0 0;
-    }
-
-    .date {
-      color: var(--muted);
-      font-size: 0.92rem;
-      white-space: nowrap;
-    }
-
-    .news-link {
-      margin-left: 6px;
-      font-size: 0.92rem;
-    }
-
-    .news-archive {
-      margin-top: 18px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-    }
-
-    .news-archive summary {
-      color: var(--accent-dark);
-      cursor: pointer;
-      font-weight: 600;
-    }
-
-    .news-archive[open] summary {
-      margin-bottom: 16px;
-    }
-
-        .nw {
-      white-space: nowrap;
-    }
-
-    .news-year summary {
-      padding: 6px 0;
-      color: var(--text);
-      cursor: pointer;
-      font-size: 1.05rem;
-      font-weight: 650;
-    }
-
-    .news-year summary::marker {
-      color: var(--accent-dark);
-    }
-
-    .news-year ul {
-      margin: 4px 0 14px 5px;
-      padding: 2px 0 2px 18px;
-      border-left: 2px solid var(--border);
-      list-style: none;
-    }
-
-    .news-year li {
-      margin: 0 0 14px;
-    }
-
-    .news-year li:last-child {
-      margin-bottom: 0;
-    }
-
-    .news-year .details {
-      display: block;
-      margin-top: 2px;
-      font-size: 0.95rem;
-    }
-
-    .content-list {
-      display: grid;
-      gap: 22px;
-    }
-
-    .row {
-      display: grid;
-      grid-template-columns: 135px minmax(0, 1fr);
-      gap: 22px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .row:last-child {
-      padding-bottom: 0;
-      border-bottom: 0;
-    }
-
-    .row p {
-      margin: 0;
-    }
-
-    .details {
-      color: var(--muted);
-    }
-
-    .clinical-summary {
-      padding: 24px 26px;
-      border-left: 3px solid var(--accent);
-      background: var(--accent-soft);
-    }
-
-    .clinical-summary p {
-      margin: 0 0 12px;
-    }
-
-    .clinical-summary p:last-child {
-      margin-bottom: 0;
-    }
-
-    .cv-note {
-      margin-top: 56px;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .cv-note p {
-      margin: 0;
-    }
-
-    .cv-note a {
-      color: var(--accent-dark);
-      font-weight: 600;
-    }
-
-    .contact-list p {
-      margin: 0 0 8px;
-    }
-
-    footer {
-      margin-top: 64px;
-      padding: 26px 0;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 760px) {
-      .topbar {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 16px 0;
-      }
-
-      nav {
-        gap: 12px 16px;
-      }
-
-      .hero {
-        min-height: auto;
-        padding: 48px 0 56px;
-      }
-
-      .intro-layout,
-      .overview-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .intro-layout {
-        gap: 36px;
-      }
-
-      .overview-grid {
-        gap: 34px;
-      }
-
-      .headshot {
-        width: 180px;
-      }
-
-      .row {
-        grid-template-columns: 1fr;
-        gap: 4px;
-      }
-
-      h1 {
-        gap: 0.25em;
-      }
+    @media (pointer: coarse) {
+      nav a, .links a { min-height: 44px; display: flex; align-items: center; }
     }
   </style>
 </head>
-
 <body>
-
   <header>
-    <div class="container topbar">
-      <a class="site-name" href="index.html">Xinming Zhou</a>
-
+    <div class="wrap mast">
+      <div>
+        <h1><a href="#home">Xinming Zhou <span lang="zh">周歆茗</span></a></h1>
+        <p class="pronunciation">/ɕín.mǐŋ/ &nbsp;·&nbsp; SHEEN-ming</p>
+      </div>
       <nav aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
         <a href="research.html">Research</a>
         <a href="#publications">Publications</a>
-        <a href="Xinming-Zhou-CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
-        <a href="#contact">Contact</a>
+        <a href="#clinical">Clinical Training</a>
+        <a href="Xinming-Zhou-CV.pdf" target="_blank" rel="noopener">CV</a>
       </nav>
     </div>
   </header>
 
-  <main>
-
-    <section class="hero">
-      <div class="container intro-layout">
-
-        <img
-          class="headshot"
-          src="headshot.jpg"
-          alt="Portrait of Xinming Zhou"
-          loading="lazy"
-        >
-
-        <div class="intro-text">
-          <h1>
-            Xinming Zhou
-            <span class="chinese-name">周歆茗</span>
-          </h1>
-
-          <p class="name-pronunciation">
-            /ɕín.mǐŋ/ &nbsp;·&nbsp; SHEEN-ming
-          </p>
-
-          <p>
-            I am a third-year Ph.D. student in Speech, Language, and Hearing Sciences 
-            at The University of Texas at Austin, advised by Dr. Chang Liu. 
-          </p>
-
-          <p>
-            With a B.A. in Cognitive Science from UConn and an M.S. in Neuroscience
-            and Education from Teachers College, Columbia University, my research 
-            examines how cognitive, neural and social factors contribute to individual
-            differences in challenging speech perception, such as speech-in-noise. 
-          </p>
-
-          <p>
-            I am also committed to bridging the gap between audiology and base science 
-            with concurrent clinical audiology training toward ASHA CCC-A certification 
-            upon graduation.
-          </p>
-
-          <div class="profile-links">
-
-            <a
-              href="https://scholar.google.com/citations?user=wLqK3e4AAAAJ&hl=en"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Google Scholar
-            </a>
-
-            <a
-              href="https://www.researchgate.net/profile/Xinming-Zhou-2"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              ResearchGate
-            </a>
-            
-            <a
-              href="https://www.linkedin.com/in/xinmingzhou/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn
-            </a>
-          </div>
-
-          <a
-            class="scroll-cue"
-            href="#education-news"
-            aria-label="Scroll to education and recent news"
-          >
-            More about my work ↓
-          </a>
-        </div>
-
+  <div class="wrap layout">
+    <aside id="contact" aria-label="Contact and profiles">
+      <img class="portrait" src="headshot.jpg" alt="Xinming Zhou" width="210" height="235">
+      <div class="profile">
+        <p class="position"><strong>Ph.D. Student</strong>Speech, Language, and <br>Hearing Sciences</p>
+        <p>The University of Texas <br>at Austin</p>
+        <ul class="links">
+          <li><a href="mailto:xinming.zhou@austin.utexas.edu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            Email
+          </a></li>
+          <li><a href="https://scholar.google.com/citations?user=wLqK3e4AAAAJ&amp;hl=en" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9 12 4 23 9 12 14Z M5 11v6q7 5 14 0v-6M22 10v7"/></svg>
+            Google Scholar
+          </a></li>
+          <li><a href="https://www.researchgate.net/profile/Xinming-Zhou-2" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V4h6a4.5 4.5 0 0 1 0 9H3m5 0 6 7M22 5a3 3 0 1 0-5 2v1a3 3 0 0 0 6 0V7h-3"/></svg>
+            ResearchGate
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/xinmingzhou/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="2"/><path d="M7 10v7m0-10v.1m4 3v7m0-4a3 3 0 0 1 6 0v4"/></svg>
+            LinkedIn
+          </a></li>
+        </ul>
       </div>
-    </section>
+    </aside>
 
-    <div class="section-band" id="education-news">
-      <div class="container overview-grid">
+    <main>
+      <section class="panel" id="home" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <p>With my advisor, Dr. Chang Liu, I study why some listeners find it easier than others to understand speech in challenging conditions.</p>
+        <p>I use behavioral and electrophysiological methods to investigate how cognition, neural processing, and social experience shape speech perception.</p>
+        <p>Alongside my research, I am pursuing clinical training in audiology. I am particularly interested in improving the clinical assessment of speech-in-noise difficulties.</p>
 
-        <section class="overview-box">
-          <h2>Education</h2>
-
-          <div class="education-item">
-            <p>
-              <strong>Ph.D., Speech, Language, and Hearing Sciences</strong><br>
-              The University of Texas at Austin, 2024–Present
-            </p>
-          </div>
-
-          <div class="education-item">
-            <p>
-              <strong>M.S., Neuroscience and Education</strong><br>
-              Teachers College, Columbia University, 2022–2024
-            </p>
-          </div>
-
-          <div class="education-item">
-            <p>
-              <strong>B.A., Cognitive Science, Magna Cum Laude</strong><br>
-              Minor in Neuroscience<br>
-              University of Connecticut, 2018–2022
-            </p>
-          </div>
+        <section class="news" id="education-news" aria-labelledby="news-title">
+          <h2 id="news-title">Recent News</h2>
+          <!-- Add new years above older ones. Keep "open" on the newest year only. -->
+          <details open>
+            <summary><span>2027 <small>Upcoming</small></span></summary>
+            <ul class="updates">
+              <li><time datetime="2027-02">Feb</time>
+                <div>I’ll present a poster on digit recall and speech understanding in noise at the <strong>ARO MidWinter Meeting</strong> in San Francisco, February 5–10.</div>
+              </li>
+              <li><time datetime="2027-04">Apr</time>
+                <div>I’ll present my study of message style, trust, and comprehension in older adults with hearing difficulties at <strong>Into the Tank: Research Edition</strong> at the AAA Convention in St. Louis, April 7–10.</div>
+              </li>
+            </ul>
+          </details>
+          <details>
+            <summary>2026</summary>
+            <ul class="updates">
+              <li><time datetime="2026-11">Nov</time>
+                <div>My study funded by the <a href="https://uthealthcomm.org/research/health-communication-scholars-program">Health Communication Scholars Program</a> was selected for the 2027 AAA Convention.</div>
+              </li>
+              <li><time datetime="2026-11">Nov</time>
+                <div>My first-author poster with Dr. Chang Liu, “Conditional Associations Between Digit Recall and Speech-in-Noise Intelligibility,” was accepted for ARO 2027.</div>
+              </li>
+              <li><time datetime="2026-10">Oct</time>
+                <div>I received a 2027 ARO MidWinter Meeting Travel Award.</div>
+              </li>
+              <li><time datetime="2026-07">Jul</time>
+                <div>I gave a flash talk on L2-accented speech perception at the <a href="https://cognitivesciencesociety.org/wp-content/uploads/2026/07/Podium-CogSci-2026-program-v106.pdf">Cognitive Science Society annual meeting</a>.</div>
+              </li>
+              <li><time datetime="2026-07">Jul</time>
+                <div>I received the <a href="https://www.audiology.org/congratulations-to-our-2026-scholarship-recipients/">Sadanand Singh Memorial Scholarship</a> from the American Academy of Audiology Foundation.</div>
+              </li>
+              <li><time datetime="2026-07">Jul</time>
+                <div>I received ASHA’s <a href="https://www.asha.org/students/arta-award-recipients/">Audiology/Hearing Science Research Travel Award</a>.</div>
+              </li>
+              <li><time datetime="2026-05">May</time>
+                <div>Our <a href="https://doi.org/10.1044/2026_JSLHR-26-00061">systematic review of sleep and speech perceptual learning</a> was accepted by <em>JSLHR</em>.</div>
+              </li>
+              <li><time datetime="2026-03">Mar</time>
+                <div>The Health Communication Scholars Program funded my study of communication and trust in older adults with hearing loss.</div>
+              </li>
+              <li><time datetime="2026-02">Feb</time>
+                <div>I received UT Austin’s 2026–2027 Outstanding Graduate Research Fellowship.</div>
+              </li>
+            </ul>
+          </details>
         </section>
 
-        <section class="overview-box">
-          <h2>Recent News</h2>
-
-          <div class="homepage-news">
-
-            <details class="news-year" open>
-              <summary>Fall 2026</summary>
-              <ul>
-                <li>
-                  <strong><time datetime="2026-11">November 2026</time>:</strong>
-                  Accepted to &ldquo;Into the Tank: Research Edition,&rdquo; 2027 AAA Convention (St. Louis, <span class="nw">April 7&ndash;10</span>)
-                  <span class="details"><a href="https://uthealthcomm.org/research/health-communication-scholars-program" target="_blank" rel="noopener noreferrer">Health Communication Scholars Program</a>-funded study on message style, trust, and comprehension in older adults with hearing difficulties</span>
-                </li>
-                <li>
-                  <strong><time datetime="2026-11">November 2026</time>:</strong>
-                  First-author poster accepted at the 2027 ARO MidWinter Meeting (San Francisco, <span class="nw">February 5&ndash;10</span>)
-                  <span class="details">&ldquo;Conditional Associations Between Digit Recall and Speech-in-Noise Intelligibility,&rdquo; with Dr. Chang Liu</span>
-                </li>
-                <li>
-                  <strong><time datetime="2026-10">October 2026</time>:</strong>
-                  Awarded a 2027 ARO MidWinter Meeting Travel Award
-                </li>
-              </ul>
-            </details>
-
-            <details class="news-year">
-              <summary>Earlier in 2026</summary>
-              <ul>
-                <li>
-                  <strong><time datetime="2026-07">July 2026</time>:</strong>
-                  Flash talk at the Cognitive Science Society annual meeting on L2-accented speech perception
-                  <a class="news-link" href="https://cognitivesciencesociety.org/wp-content/uploads/2026/07/Podium-CogSci-2026-program-v106.pdf" target="_blank" rel="noopener noreferrer">Program</a>
-                </li>
-                <li>
-                  <strong><time datetime="2026-07">July 2026</time>:</strong>
-                  2026 Sadanand Singh Memorial Scholarship, American Academy of Audiology Foundation
-                  <a class="news-link" href="https://www.audiology.org/congratulations-to-our-2026-scholarship-recipients/" target="_blank" rel="noopener noreferrer">Announcement</a>
-                </li>
-                <li>
-                  <strong><time datetime="2026-07">July 2026</time>:</strong>
-                  2026 Audiology/Hearing Science Research Travel Award, ASHA
-                  <a class="news-link" href="https://www.asha.org/students/arta-award-recipients/" target="_blank" rel="noopener noreferrer">Award recipients</a>
-                </li>
-                <li>
-                  <strong><time datetime="2026-05">May 2026</time>:</strong>
-                  Systematic review on sleep-dependent consolidation accepted by <em>JSLHR</em>
-                  <a class="news-link" href="https://doi.org/10.1044/2026_JSLHR-26-00061" target="_blank" rel="noopener noreferrer">Paper</a>
-                </li>
-                <li>
-                  <strong><time datetime="2026-03">March 2026</time>:</strong>
-                  Health Communication Scholars Program funding for a study of communication and trust in older adults with hearing loss
-                </li>
-                <li>
-                  <strong><time datetime="2026-02">February 2026</time>:</strong>
-                  2026&ndash;2027 Outstanding Graduate Research Fellowship, UT Austin
-                </li>
-              </ul>
-            </details>
-
-          </div>
-        </section>
-
-        
-      </div>         <!-- closes .container overview-grid -->
-    </div>
-                      
-    <div class="container">
-
-      <section id="publications" class="content-section">
-        <h2> Publications</h2>
-
-        <div class="content-list">
-          <div>
-            <p>
-    <strong>Zhou, X.</strong>, Heffner, C., &amp; Myers, E. B. (2026).
-    The role of vocabulary knowledge and social contact in L2-accented
-    speech perception: Evidence from low-exposure listeners.
-    <em>Proceedings of the Annual Meeting of the Cognitive Science Society</em>.
-    <a href="https://escholarship.org/uc/item/2sq1r02d" target="_blank" rel="noopener noreferrer">https://escholarship.org/uc/item/2sq1r02d</a>
-  </p>
-          </div>
-          
-          <div>
-            <p>
-    <strong>Zhou, X.</strong>, &amp; Earle, F. S. (2026).
-    The differential impact of sleep-dependent consolidation in
-    speech perceptual learning: A systematic review.
-    <em>Journal of Speech, Language, and Hearing Research</em>.
-    <a href="https://doi.org/10.1044/2026_JSLHR-26-00061" target="_blank" rel="noopener noreferrer">https://doi.org/10.1044/2026_JSLHR-26-00061</a>
-  </p>
-          </div>
-
+        <div class="background">
+          <details id="education">
+            <summary>Education</summary>
+            <p><strong>Ph.D., Speech, Language, and Hearing Sciences</strong><br>The University of Texas at Austin, 2024–present</p>
+            <p><strong>M.S., Neuroscience and Education</strong><br>Teachers College, Columbia University, 2022–2024</p>
+            <p><strong>B.A., Cognitive Science, magna cum laude</strong><br>Minor in Neuroscience<br>University of Connecticut, 2018–2022</p>
+          </details>
+          <details id="funding">
+            <summary>Research Funding</summary>
+            <p><a href="https://uthealthcomm.org/research/health-communication-scholars-program">Health Communication Scholars Program</a> (2026–2027)<br>
+              <em>I hear you: Examining communication strategies and settings to strengthen trust and understanding in older adults with hearing loss</em><br>
+              Principal Investigator · Center for Health Communication, UT Austin · $2,500</p>
+            <p><a href="https://braincognitivesciences.institute.uconn.edu/tag/undergraduate-research-awards/">Undergraduate Summer Research Award</a> (2021–2022)<br>
+              <em>How prior experience shapes accent adaptation</em><br>
+              Principal Investigator · UConn Institute for the Brain and Cognitive Sciences · $5,000</p>
+          </details>
         </div>
       </section>
 
-      <section id="clinical" class="content-section">
-        <h2>Clinical Training</h2>
-
-        <div class="clinical-summary">
-          <p>
-            Completed 700 hours of supervised clinical
-            audiology training across university clinics, private practices,
-            otolaryngology settings, pediatric hospital, and community screening programs.
-          </p>
-
-          <p>
-            My experience includes hearing evaluation, hearing aid consultation
-            and follow-up, tinnitus assessment, cochlear implant services,
-            vestibular testing, auditory processing assessment, pediatric and
-            adult screening, and auditory electrophysiology.
-          </p>
-        </div>
+      <section class="panel" id="publications" aria-labelledby="pub-title">
+        <h2 id="pub-title">Publications</h2>
+        <p><strong>Zhou, X.</strong>, Heffner, C., &amp; Myers, E. B. (2026).
+          <a href="https://escholarship.org/uc/item/2sq1r02d">The role of vocabulary knowledge and social contact in L2-accented speech perception: Evidence from low-exposure listeners</a>.
+          <em>Proceedings of the Annual Meeting of the Cognitive Science Society</em>.</p>
+        <p><strong>Zhou, X.</strong>, &amp; Earle, F. S. (2026).
+          <a href="https://doi.org/10.1044/2026_JSLHR-26-00061">The differential impact of sleep-dependent consolidation in speech perceptual learning: A systematic review</a>.
+          <em>Journal of Speech, Language, and Hearing Research</em>.</p>
+        <p class="muted">See my <a href="Xinming-Zhou-CV.pdf">CV</a> for presentations and additional work.</p>
       </section>
 
-      <section id="funding" class="content-section">
-        <h2>Research Funding</h2>
-
-        <div class="content-list">
-
-          <div class="row">
-            <div class="date">2026–2027</div>
-
-            <div>
-              <h3>
-                <a
-                  href="https://uthealthcomm.org/research/health-communication-scholars-program"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Health Communication Scholars Program
-                </a>
-              </h3>
-
-              <p><strong>Role:</strong> Principal Investigator</p>
-
-              <p>
-                <em>
-                  I hear you: Examining communication strategies and settings
-                  to strengthen trust and understanding in older adults with
-                  hearing loss
-                </em>
-              </p>
-
-              <p class="details">
-                Center for Health Communication,
-                The University of Texas at Austin · $2,500
-              </p>
-            </div>
-          </div>
-
-          <div class="row">
-            <div class="date">2021–2022</div>
-
-            <div>
-              <h3>
-                <a
-                  href="https://braincognitivesciences.institute.uconn.edu/tag/undergraduate-research-awards/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Undergraduate Summer Research Award
-                </a>
-              </h3>
-
-              <p><strong>Role:</strong> Principal Investigator</p>
-
-              <p>
-                <em>How prior experience shapes accent adaptation</em>
-              </p>
-
-              <p class="details">
-                UConn Institute for the Brain and Cognitive Sciences · $5,000
-              </p>
-            </div>
-          </div>
-
-        </div>
+      <section class="panel" id="clinical" aria-labelledby="clinical-title">
+        <h2 id="clinical-title">Clinical Training</h2>
+        <p>I have completed 800 hours of supervised clinical audiology training in university clinics, private practices, otolaryngology settings, a pediatric hospital, and community screening programs.</p>
+        <p>My experience includes hearing evaluations, hearing aid consultations and follow-up, tinnitus assessment, cochlear implant services, vestibular testing, auditory processing assessment, pediatric and adult screening, and auditory electrophysiology.</p>
+        <p class="muted">My <a href="Xinming-Zhou-CV.pdf">CV</a> lists my clinical placements.</p>
       </section>
+    </main>
+  </div>
 
-      <div class="cv-note">
-        <p>
-          Additional publications, presentations, clinical placements, awards,
-          teaching, service, and professional activities are available in my
-          <a
-            href="Xinming-Zhou-CV.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            CV
-          </a>.
-        </p>
-      </div>
+  <footer class="wrap">&copy; <span id="year">2026</span> Xinming Zhou</footer>
 
-      <section id="contact" class="content-section">
-        <h2>Contact</h2>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-        <div class="contact-list">
-          <p><strong>Xinming Zhou 周歆茗</strong></p>
+    // Navigation stays within this file. Without JavaScript, all sections remain readable.
+    const panels = document.querySelectorAll('main > .panel');
+    const localLinks = document.querySelectorAll('nav a[href^="#"]');
+    document.querySelector('main').classList.add('tabs');
 
-          <p>
-            Department of Speech, Language, and Hearing Sciences<br>
-            The University of Texas at Austin
-          </p>
-
-          <p>
-            Email: xinming dot zhou at austin dot utexas dot edu
-          </p>
-        </div>
-      </section>
-
-      <footer>
-        <p>
-          Xinming Zhou · Department of Speech, Language, and Hearing Sciences ·
-          The University of Texas at Austin
-        </p>
-      </footer>
-
-    </div>
-  </main>
-
+    function showSection() {
+      const anchor = document.getElementById(location.hash.slice(1));
+      const active = anchor?.closest('.panel') || document.getElementById('home');
+      for (const panel of panels) panel.hidden = panel !== active;
+      for (const link of localLinks) {
+        if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      }
+      if (anchor?.matches('details')) anchor.open = true;
+      if (anchor && anchor !== active) anchor.scrollIntoView();
+      else if (anchor && active.id !== 'home' && window.matchMedia('(max-width: 700px)').matches) active.scrollIntoView();
+      else window.scrollTo(0, 0);
+    }
+    for (const link of document.querySelectorAll('a[href^="#"]')) {
+      link.addEventListener('click', event => {
+        if (link.hash === location.hash) {
+          event.preventDefault();
+          showSection();
+        }
+      });
+    }
+    window.addEventListener('hashchange', showSection);
+    showSection();
+  </script>
 </body>
 </html>
