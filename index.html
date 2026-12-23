@@ -6,8 +6,10 @@
   <meta name="description" content="Xinming Zhou, Ph.D. student at The University of Texas at Austin. Research on speech perception, individual differences, and clinical assessment of speech-in-noise difficulties.">
   <title>Xinming Zhou | Speech, Language, and Hearing Sciences</title>
   
-    <style>
+  <style>
     :root {
+      /* At full desktop width, 1rem is 17.6px with default browser settings. */
+      font-size: clamp(100%, calc(90% + 0.25vw), 110%);
       --ink: #333f48;
       --accent: #bf5700;
       --muted: #565e63;
@@ -18,103 +20,98 @@
       margin: 0;
       background: #fff;
       color: var(--ink);
-      font: 16px/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font: 1rem/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     }
-    .wrap { width: min(90%, 920px); margin-inline: auto; }
-    a { color: var(--accent); text-underline-offset: 3px; }
+    .wrap { width: min(91%, 57.5rem); margin-inline: auto; }
+    a { color: var(--accent); text-underline-offset: 0.1875rem; }
     a:hover { color: #833d07; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 0.25rem; }
     h1, h2 { margin: 0; line-height: 1.24; font-weight: 600; letter-spacing: -.025em; }
-    h1 { font: 500 clamp(26px, 4vw, 31px)/1.2 Georgia, serif; color: var(--accent); }
-    h2 { font-size: 23px; margin-bottom: 13px; }
-    p { margin: 0 0 14px; }
+    h1 { font: 500 clamp(1.625rem, 4vw, 1.9375rem)/1.2 Georgia, serif; color: var(--accent); }
+    h2 { font-size: 1.4375rem; margin-bottom: 0.8125rem; }
+    p { margin: 0 0 0.875rem; }
     header { border-bottom: 1px solid var(--line); }
-    .mast { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 23px 0 19px; }
-    .pronunciation { font-size: 13px; color: var(--muted); margin: 12px 0; }
-    .pronunciation span { font-size: 16px; color: var(--ink); margin-right: 5px; }
-    .school { color: var(--accent); font: 17px/1.22 Georgia, serif; margin: 0 0 9px; text-wrap: balance; }
+    .mast { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.875rem 1.5rem; padding: 1.4375rem 0 1.1875rem; }
+    .pronunciation { font-size: 0.8125rem; color: var(--muted); margin: 0.75rem 0; }
+    .pronunciation span { font-size: 1rem; color: var(--ink); margin-right: 0.3125rem; }
+    .school { color: var(--accent); font: 1.0625rem/1.22 Georgia, serif; margin: 0 0 0.5625rem; text-wrap: balance; }
     .profile { min-width: 0; }
-    .email-text { display: flex; align-items: flex-start; gap: 9px; margin: 4px 0 9px; font-size: 13.5px; text-wrap: balance; }
+    .email-text { display: flex; align-items: flex-start; gap: 0.5625rem; margin: 0.25rem 0 0.5625rem; font-size: 0.84375rem; text-wrap: balance; }
     .email-text svg { flex: none; margin-top: 2px; }
     .links a { color: var(--ink); }
     .links svg { color: var(--accent); }
-    nav { display: flex; flex-wrap: wrap; gap: 4px clamp(15px, 2.4vw, 28px); font-size: 14px; font-weight: 500; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.25rem clamp(0.875rem, 2vw, 1.625rem); font-size: 0.875rem; font-weight: 500; }
     nav a, h1 a { color: inherit; text-decoration: none; }
-    nav a { padding: 5px 0; border-bottom: 2px solid transparent; }
+    nav a { padding: 0.3125rem 0; border-bottom: 2px solid transparent; }
     nav a:hover, nav a[aria-current] { color: var(--accent); border-color: currentColor; }
-    .layout { display: grid; grid-template-columns: clamp(180px, 22vw, 210px) minmax(0, 1fr); gap: clamp(34px, 6vw, 68px); padding: 36px 0 42px; }
-    .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1/1.12; object-fit: cover; border-radius: 3px; }
-    .profile { font-size: 14px; line-height: 1.48; color: var(--muted); }
-    .position { margin: 0 0 15px; text-wrap: balance; }
-    .position strong { display: block; color: var(--ink); font-size: 15px; margin-bottom: 2px; }
-    .links { border-top: 1px solid var(--line); list-style: none; padding: 9px 0 0; margin: 0; }
-    .links a { display: flex; align-items: center; gap: 10px; min-height: 32px; text-decoration: none; width: fit-content; }
+    .layout { display: grid; grid-template-columns: 13.125rem minmax(0, 1fr); gap: clamp(2.125rem, 6vw, 4.25rem); padding: 2.25rem 0 2.625rem; }
+    .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1/1.12; object-fit: cover; border-radius: 0.1875rem; }
+    .profile { font-size: 0.875rem; line-height: 1.48; color: var(--muted); }
+    .position { margin: 0 0 0.9375rem; text-wrap: balance; }
+    .position strong { display: block; color: var(--ink); font-size: 0.9375rem; margin-bottom: 2px; }
+    .links { border-top: 1px solid var(--line); list-style: none; padding: 0.5625rem 0 0; margin: 0; }
+    .links a { display: flex; align-items: center; gap: 0.625rem; min-height: 2rem; text-decoration: none; width: fit-content; }
     .links a:hover { text-decoration: underline; }
-    .links svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-    .news { margin-top: 27px; }
+    .links svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .news { margin-top: 1.6875rem; }
     .news > summary, .background > details > summary {
-      font-size: 18px; min-height: 54px; letter-spacing: -.015em;
+      font-size: 1.125rem; min-height: 3.375rem; letter-spacing: -.015em;
     }
     .news > details {
-      margin-left: 3px; padding-left: 16px;
+      margin-left: 0.1875rem; padding-left: 1rem;
       border: 0; border-left: 2px solid var(--accent);
     }
-    .news > details:last-child { margin-bottom: 20px; }
+    .news > details:last-child { margin-bottom: 1.25rem; }
     .news > details + details > summary { border-top: 1px solid var(--line); }
-    .news > details > summary { min-height: 44px; font-size: 15px; }
+    .news > details > summary { min-height: 2.75rem; font-size: 0.9375rem; }
     .news strong { font-weight: 500; }
     details { border-top: 1px solid var(--line); }
-    summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 47px; cursor: pointer; list-style: none; font-weight: 600; font-size: 17px; }
+    summary { display: flex; align-items: center; justify-content: space-between; gap: 0.625rem; min-height: 2.9375rem; cursor: pointer; list-style: none; font-weight: 600; font-size: 1.0625rem; }
     summary::-webkit-details-marker { display: none; }
     summary::after {
-      content: ""; flex: none; width: 8px; height: 8px; margin: 0 6px 4px 12px;
+      content: ""; flex: none; width: 0.5rem; height: 0.5rem; margin: 0 0.375rem 0.25rem 0.75rem;
       border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg);
     }
-    details[open] > summary::after { transform: rotate(225deg); margin-bottom: -4px; }
-    .news > details > summary::after { width: 6px; height: 6px; }
+    details[open] > summary::after { transform: rotate(225deg); margin-bottom: -0.25rem; }
+    .news > details > summary::after { width: 0.375rem; height: 0.375rem; }
     summary:hover { color: var(--accent); }
-    summary small { color: var(--accent); margin-left: 7px; font-size: 13px; font-weight: 500; }
-    .updates { margin: 0; padding: 0 0 18px; list-style: none; display: grid; gap: 10px; }
-    .updates li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 7px; font-size: 14px; line-height: 1.55; }
-    time { color: var(--muted); font-size: 13px; padding-top: 2px; }
-    .background { border-bottom: 1px solid var(--line); font-size: 15px; }
-    .background p { margin: 0 0 16px; }
+    summary small { color: var(--accent); margin-left: 0.4375rem; font-size: 0.8125rem; font-weight: 500; }
+    .updates { margin: 0; padding: 0 0 1.125rem; list-style: none; display: grid; gap: 0.625rem; }
+    .updates li { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0.4375rem; font-size: 0.875rem; line-height: 1.55; }
+    time { color: var(--muted); font-size: 0.8125rem; padding-top: 2px; }
+    .background { border-bottom: 1px solid var(--line); font-size: 0.9375rem; }
+    .background p { margin: 0 0 1rem; }
     .muted { color: var(--muted); }
-    .panel { scroll-margin-top: 20px; }
-    .panel + .panel { margin-top: 26px; }
+    .panel { scroll-margin-top: 1.25rem; }
+    .panel + .panel { margin-top: 1.625rem; }
     .panel[hidden] { display: none; }
     .tabs .panel { margin-top: 0; }
-    footer { border-top: 1px solid var(--line); color: var(--muted); text-align: center; padding: 21px 0 30px; font-size: 13px; }
-    @media (max-width: 700px) {
-      .mast { flex-direction: column; align-items: flex-start; gap: 10px; padding: 18px 0 10px; }
-      nav { font-size: 14px; gap: 2px 16px; }
-      .layout { grid-template-columns: 1fr; gap: 26px; padding: 24px 0 32px; }
-      aside { display: grid; grid-template-columns: minmax(95px, 36%) 1fr; align-items: start; gap: 18px; }
-      .portrait { max-width: 175px; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); text-align: center; padding: 1.3125rem 0 1.875rem; font-size: 0.8125rem; }
+    @media (max-width: 46em) {
+      .mast { flex-direction: column; align-items: flex-start; gap: 0.625rem; padding: 1.125rem 0 0.625rem; }
+      nav { font-size: 0.875rem; gap: 2px 1rem; }
+      .layout { grid-template-columns: 1fr; gap: 1.625rem; padding: 1.5rem 0 2rem; }
+      aside { display: grid; grid-template-columns: minmax(5.9375rem, 36%) 1fr; align-items: start; gap: 1.125rem; }
+      .portrait { max-width: 10.9375rem; }
       .position { margin-top: 0; }
-      .profile { font-size: 13.5px; }
-      .profile p { margin-bottom: 8px; }
+      .profile { font-size: 0.84375rem; }
+      .profile p { margin-bottom: 0.5rem; }
       .pronunciation { margin-top: 0; }
-      .school { font-size: 16px; }
-      .links { padding-top: 5px; }
-      h2 { font-size: 21px; }
+      .school { font-size: 1rem; }
+      .links { padding-top: 0.3125rem; }
+      h2 { font-size: 1.3125rem; }
     }
-    @media (max-width: 520px) {
+    @media (max-width: 33em) {
       .profile { display: contents; }
       .identity { grid-column: 2; }
-      .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 14px; }
-      .links a { gap: 5px; }
-      .email-text { width: 100%; margin-bottom: 4px; }
-      .news > details { padding-left: 12px; }
+      .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 0.875rem; }
+      .links a { gap: 0.3125rem; }
+      .email-text { width: 100%; margin-bottom: 0.25rem; }
+      .news > details { padding-left: 0.75rem; }
     }
     @media (pointer: coarse) {
-      nav a, .links a { min-height: 44px; display: flex; align-items: center; }
+      nav a, .links a { min-height: 2.75rem; display: flex; align-items: center; }
     }
-  .funding-status.completed {
-  margin-top: 24px;
-  padding-top: 18px;
-  border-top: 1px solid #e1e3e5;
-}
 
 .updates li > div {
   grid-column: 2;
@@ -124,41 +121,60 @@
   margin-top: 0;
 }
 
-</style>  
-
-<style>
   .identity .pronunciation {
-    font-size: 12px;
-    margin-bottom: 7px;
+    font-size: 0.75rem;
+    margin-bottom: 0.4375rem;
   }
 
   .identity .pronunciation span {
-    font-size: 14px;
+    font-size: 0.875rem;
   }
 
   .identity .position {
-    font-size: 13px;
+    font-size: 0.8125rem;
     line-height: 1.4;
-    margin-bottom: 8px;
+    margin-bottom: 0.5rem;
   }
 
   .identity .school {
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 1.3;
   }
 
   .background > details > summary {
-    font-size: 16px;
-    min-height: 48px;
+    font-size: 1rem;
+    min-height: 3rem;
   }
 
   #funding p {
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 1.55;
-    margin-bottom: 12px;
+    margin-bottom: 0.75rem;
   }
-</style>
-  
+
+    main, aside, .identity { min-width: 0; }
+    nav a { white-space: nowrap; }
+    .identity .school { text-wrap: wrap; }
+    .links, .background, main p { overflow-wrap: anywhere; }
+    @media (min-width: 46.01em) {
+      .identity .school { font-size: .875rem; letter-spacing: -.012em; }
+    }
+    @media (max-width: 56em) {
+      .mast { flex-direction: column; align-items: flex-start; gap: .5rem; }
+      nav { width: 100%; justify-content: space-between; }
+    }
+    @media (max-width: 38em) {
+      nav { display: grid; grid-template-columns: repeat(3, max-content);
+            justify-content: space-between; gap: .2rem .6rem; }
+      nav a { width: fit-content; }
+      .portrait { width: 100%; }
+      .identity .school { text-wrap: balance; }
+    }
+    @media (max-width: 22em) {
+      nav { grid-template-columns: repeat(2, max-content); justify-content: start; column-gap: 2rem; }
+      aside { gap: .75rem; }
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -168,6 +184,7 @@
         <a href="#home" aria-current="page">Home</a>
         <a href="research.html">Research</a>
         <a href="#publications">Publications</a>
+        <a href="#teaching">Teaching</a>
         <a href="#clinical">Clinical Training</a>
         <a href="Xinming-Zhou-CV.pdf" target="_blank" rel="noopener">CV</a>
       </nav>
@@ -218,7 +235,7 @@
         </p>
 
 <p>
-  My research examines why listeners differ in their ability to understand speech in challenging listening conditions. I use behavioral and electrophysiological methods to investigate how cognition, neural processing, and social experience shape speech perception.
+  I study why some listeners have more difficulty than others understanding speech in noise. I use behavioral and electrophysiological methods to investigate how cognition, neural processing, and social experience shape speech perception.
 </p>
           
         <p>
@@ -233,12 +250,11 @@
             <p><strong>B.A., Cognitive Science, magna cum laude</strong><br>Minor in Neuroscience<br>University of Connecticut, 2018–2022</p>
           </details>
 
-
 <details id="funding" class="news">
   <summary>Research Funding</summary>
 
-  <details>
-    <summary>Ongoing &amp; Upcoming</summary>
+  <details open>
+    <summary>Current &amp; Upcoming</summary>
 
     <p>
       <a href="https://www.tshfoundation.org/Awards/Research-Grants/Elisabeth-Wiig-Doctoral-Student-Research-Fund">
@@ -274,8 +290,7 @@
   </details>
 
 </details>
-          
-        
+
         <details class="news" id="education-news">
   <summary id="news-title">Recent News</summary>
 
@@ -314,7 +329,7 @@
                 <div>My first-authored <a href="https://doi.org/10.1044/2026_JSLHR-26-00061">systematic review of sleep and speech perceptual learning</a> was accepted by <em>JSLHR</em>.</div>
               </li>
               <li><time datetime="2026-03">Mar</time>
-                <div>Received Health Communication Scholars Program funding for my study in communication and trust among older adults with hearing difficulties</div>
+                <div>The Health Communication Scholars Program funded my study of communication and trust in older adults with hearing difficulties.</div>
               </li>
               <li><time datetime="2026-02">Feb</time>
                 <div>I received UT Austin’s 2026–2027 <a href="https://graduate.utexas.edu/funding/fellowships/grad-school/continuing">Outstanding Graduate Research Fellowship</a>.</div>
@@ -328,25 +343,24 @@
       <section class="panel" id="publications" aria-labelledby="pub-title">
         <h2 id="pub-title">Publications</h2>
         <p><strong>Zhou, X.</strong>, Heffner, C., &amp; Myers, E. B. (2026).
-          <a href="https://escholarship.org/uc/item/2sq1r02d">The role of vocabulary knowledge and social contact in L2-accented speech perception: Evidence from low-exposure listeners</a>.
-          <em>Proceedings of the Annual Meeting of the Cognitive Science Society</em>.</p>
+          <a href="https://escholarship.org/uc/item/2sq1r02d">Vocabulary knowledge and social contact in L2-accented speech perception: Evidence from low-exposure listeners</a>.
+          <em>Proceedings of the Annual Meeting of the Cognitive Science Society, 48</em>.</p>
         <p><strong>Zhou, X.</strong>, &amp; Earle, F. S. (2026).
           <a href="https://doi.org/10.1044/2026_JSLHR-26-00061">The differential impact of sleep-dependent consolidation in speech perceptual learning: A systematic review</a>.
-          <em>Journal of Speech, Language, and Hearing Research</em>.</p>
+          <em>Journal of Speech, Language, and Hearing Research, 69</em>(10), 4879–4901.</p>
         <p class="muted">See my <a href="Xinming-Zhou-CV.pdf">CV</a> for presentations and additional work.</p>
       </section>
 
       <section class="panel" id="teaching" aria-labelledby="teaching-title">
   <h2 id="teaching-title">Teaching &amp; Mentoring</h2>
-  <p>My teaching spans hearing science, speech science, and neuroscience. I have also given guest lectures on hearing loss and accented speech.</p>
   <div class="background">
     <details open>
       <summary>Selected Teaching</summary>
       <p><strong>The University of Texas at Austin</strong><br>
-        SLH 113P, Hearing Science Laboratory — Lead Instructor, 2025–2026<br>
-        Teaching assistance in Hearing Science (2025–2026) and Speech Science (2024–2025)</p>
+        SLH 113P, Hearing Science Laboratory — Lead Instructor, Fall 2025 and Spring 2026<br>
+        Teaching and course assistantships in Hearing Science (2025–2026) and Speech Science (2024–2025)</p>
       <p><strong>Teachers College, Columbia University</strong><br>
-        Teaching assistance in Brain and Behavior II (Spring 2024) and Research Methods in Neuroscience (Fall 2023)</p>
+        Teaching and course assistantships in Brain and Behavior II (Spring 2024) and Research Methods in Neuroscience (Fall 2023)</p>
     </details>
     <details>
       <summary>Selected Guest Lectures &amp; Workshops</summary>
@@ -366,10 +380,9 @@
   </div>
 </section>
 
-
       <section class="panel" id="clinical" aria-labelledby="clinical-title">
   <h2 id="clinical-title">Clinical Training</h2>
-  <p>Alongside my Ph.D. research, I train in clinical audiology. I’m particularly interested in how well clinical tests capture the difficulties people experience following conversations in noisy places.</p>
+  <p>I’m interested in how well hearing tests capture the difficulties people experience following conversations in noisy places.</p>
   <div class="background">
     <details open>
       <summary>Selected Clinical Placements</summary>
@@ -396,6 +409,8 @@
   </div>
 </section>
 
+    </main>
+  </div>
 
   <footer class="wrap">&copy; <span id="year">2026</span> Xinming Zhou</footer>
 
@@ -417,7 +432,7 @@
       }
       if (anchor?.matches('details')) anchor.open = true;
       if (anchor && anchor !== active) anchor.scrollIntoView();
-      else if (anchor && active.id !== 'home' && window.matchMedia('(max-width: 700px)').matches) active.scrollIntoView();
+      else if (anchor && active.id !== 'home' && window.matchMedia('(max-width: 46em)').matches) active.scrollIntoView();
       else window.scrollTo(0, 0);
     }
     for (const link of document.querySelectorAll('a[href^="#"]')) {
