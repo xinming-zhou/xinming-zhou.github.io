@@ -5,6 +5,97 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Xinming Zhou, Ph.D. student at The University of Texas at Austin. Research on speech perception, individual differences, and clinical assessment of speech-in-noise difficulties.">
   <title>Xinming Zhou | Speech, Language, and Hearing Sciences</title>
+
+  /* Email */
+.email-text {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 3px 0 10px;
+  color: var(--ink);
+  font-size: 13.5px;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+.email-text svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--muted);
+}
+
+/* Recent News */
+.news h2 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.news details {
+  margin-left: 2px;
+  padding-left: 16px;
+  border-left: 2px solid #d9e3eb;
+  border-top: 0;
+}
+
+.news details + details > summary {
+  border-top: 1px solid var(--line);
+}
+
+.news summary {
+  font-size: 15px;
+  min-height: 44px;
+  color: var(--blue);
+}
+
+.news summary::after {
+  font-size: 17px;
+}
+
+.news strong {
+  font-weight: 500;
+}
+
+.updates {
+  gap: 10px;
+  padding-bottom: 14px;
+}
+
+.updates li {
+  font-size: 14px;
+  line-height: 1.55;
+  gap: 7px;
+}
+
+/* Education and Research Funding */
+.background {
+  margin-top: 32px;
+}
+
+.background details {
+  border-top: 1px solid #c7d2dc;
+}
+
+.background summary {
+  font-size: 19px;
+  min-height: 60px;
+  letter-spacing: -0.025em;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .news details {
+    padding-left: 12px;
+  }
+
+  .background {
+    margin-top: 26px;
+  }
+
+  .background summary {
+    min-height: 55px;
+  }
+}
+  
   <style>
     :root {
       --ink: #222d38;
@@ -107,10 +198,14 @@
         <p class="position"><strong>Ph.D. Student</strong>Speech, Language, and <br>Hearing Sciences</p>
         <p>The University of Texas <br>at Austin</p>
         <ul class="links">
-          <li><a href="mailto:xinming.zhou@austin.utexas.edu">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
-            Email
-          </a></li>
+          <li class="email-text">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="2" y="5" width="20" height="14" rx="2"/>
+    <path d="m3 6 9 7 9-7"/>
+  </svg>
+  <span>xinming dot zhou at austin dot utexas dot edu</span>
+</li>
+          
           <li><a href="https://scholar.google.com/citations?user=wLqK3e4AAAAJ&amp;hl=en" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9 12 4 23 9 12 14Z M5 11v6q7 5 14 0v-6M22 10v7"/></svg>
             Google Scholar
@@ -130,9 +225,18 @@
     <main>
       <section class="panel" id="home" aria-labelledby="about-title">
         <h2 id="about-title">About Me</h2>
-        <p>With my advisor, Dr. Chang Liu, I study why some listeners find it easier than others to understand speech in challenging conditions.</p>
-        <p>I use behavioral and electrophysiological methods to investigate how cognition, neural processing, and social experience shape speech perception.</p>
-        <p>Alongside my research, I am pursuing clinical training in audiology. I am particularly interested in improving the clinical assessment of speech-in-noise difficulties.</p>
+        <p>
+          I am a Ph.D. student in Speech, Language, and Hearing Sciences at The University of Texas at Austin, advised by Dr. Chang Liu. 
+        </p>
+
+<p>
+  My research examines why listeners differ in their ability to understand speech in challenging listening conditions. I use behavioral and electrophysiological methods to investigate how cognition, neural processing, and social experience shape speech perception.
+</p>
+          
+        <p>
+          Alongside my doctoral studies, I am pursuing clinical training in audiology. I am particularly interested in improving clinical assessment of speech-in-noise difficulties.
+        </p>
+
 
         <section class="news" id="education-news" aria-labelledby="news-title">
           <h2 id="news-title">Recent News</h2>
