@@ -5,103 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Xinming Zhou, Ph.D. student at The University of Texas at Austin. Research on speech perception, individual differences, and clinical assessment of speech-in-noise difficulties.">
   <title>Xinming Zhou | Speech, Language, and Hearing Sciences</title>
-
-  /* Email */
-.email-text {
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
-  margin: 3px 0 10px;
-  color: var(--ink);
-  font-size: 13.5px;
-  line-height: 1.5;
-  text-wrap: balance;
-}
-
-.email-text svg {
-  flex: none;
-  margin-top: 2px;
-  color: var(--muted);
-}
-
-/* Recent News */
-.news h2 {
-  font-size: 19px;
-  margin-bottom: 12px;
-}
-
-.news details {
-  margin-left: 2px;
-  padding-left: 16px;
-  border-left: 2px solid #d9e3eb;
-  border-top: 0;
-}
-
-.news details + details > summary {
-  border-top: 1px solid var(--line);
-}
-
-.news summary {
-  font-size: 15px;
-  min-height: 44px;
-  color: var(--blue);
-}
-
-.news summary::after {
-  font-size: 17px;
-}
-
-.news strong {
-  font-weight: 500;
-}
-
-.updates {
-  gap: 10px;
-  padding-bottom: 14px;
-}
-
-.updates li {
-  font-size: 14px;
-  line-height: 1.55;
-  gap: 7px;
-}
-
-/* Education and Research Funding */
-.background {
-  margin-top: 32px;
-}
-
-.background details {
-  border-top: 1px solid #c7d2dc;
-}
-
-.background summary {
-  font-size: 19px;
-  min-height: 60px;
-  letter-spacing: -0.025em;
-}
-
-/* Mobile */
-@media (max-width: 700px) {
-  .news details {
-    padding-left: 12px;
-  }
-
-  .background {
-    margin-top: 26px;
-  }
-
-  .background summary {
-    min-height: 55px;
-  }
-}
   
-  <style>
+    <style>
     :root {
-      --ink: #222d38;
-      --blue: #365e7a;
-      --muted: #596774;
-      --line: #e1e6eb;
+      --ink: #333f48;
+      --accent: #bf5700;
+      --muted: #565e63;
+      --line: #dbdcd9;
     }
     * { box-sizing: border-box; }
     body {
@@ -111,44 +21,63 @@
       font: 16px/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     }
     .wrap { width: min(90%, 920px); margin-inline: auto; }
-    a { color: var(--blue); text-underline-offset: 3px; }
-    a:hover { color: #183d58; }
-    :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: #833d07; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     h1, h2 { margin: 0; line-height: 1.24; font-weight: 600; letter-spacing: -.025em; }
-    h1 { font-size: clamp(26px, 4vw, 32px); }
-    h1 span { color: var(--muted); font-size: .62em; font-weight: 400; letter-spacing: .025em; white-space: nowrap; }
+    h1 { font: 500 clamp(26px, 4vw, 31px)/1.2 Georgia, serif; color: var(--accent); }
     h2 { font-size: 23px; margin-bottom: 13px; }
     p { margin: 0 0 14px; }
     header { border-bottom: 1px solid var(--line); }
     .mast { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 23px 0 19px; }
-    .pronunciation { font-size: 13px; color: var(--muted); letter-spacing: .02em; margin: 4px 0 0; }
+    .pronunciation { font-size: 13px; color: var(--muted); margin: 12px 0; }
+    .pronunciation span { font-size: 16px; color: var(--ink); margin-right: 5px; }
+    .school { color: var(--accent); font: 17px/1.22 Georgia, serif; margin: 0 0 9px; text-wrap: balance; }
+    .profile { min-width: 0; }
+    .email-text { display: flex; align-items: flex-start; gap: 9px; margin: 4px 0 9px; font-size: 13.5px; text-wrap: balance; }
+    .email-text svg { flex: none; margin-top: 2px; }
+    .links a { color: var(--ink); }
+    .links svg { color: var(--accent); }
     nav { display: flex; flex-wrap: wrap; gap: 4px clamp(15px, 2.4vw, 28px); font-size: 14px; font-weight: 500; }
     nav a, h1 a { color: inherit; text-decoration: none; }
     nav a { padding: 5px 0; border-bottom: 2px solid transparent; }
-    nav a:hover, nav a[aria-current] { color: var(--blue); border-color: currentColor; }
+    nav a:hover, nav a[aria-current] { color: var(--accent); border-color: currentColor; }
     .layout { display: grid; grid-template-columns: clamp(180px, 22vw, 210px) minmax(0, 1fr); gap: clamp(34px, 6vw, 68px); padding: 36px 0 42px; }
     .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1/1.12; object-fit: cover; border-radius: 3px; }
     .profile { font-size: 14px; line-height: 1.48; color: var(--muted); }
-    .position { margin: 16px 0 8px; }
-    .position strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 3px; }
+    .position { margin: 0 0 15px; text-wrap: balance; }
+    .position strong { display: block; color: var(--ink); font-size: 15px; margin-bottom: 2px; }
     .links { border-top: 1px solid var(--line); list-style: none; padding: 9px 0 0; margin: 0; }
     .links a { display: flex; align-items: center; gap: 10px; min-height: 32px; text-decoration: none; width: fit-content; }
     .links a:hover { text-decoration: underline; }
     .links svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-    .news { margin-top: 30px; }
-    .news h2 { margin-bottom: 10px; }
+    .news { margin-top: 27px; }
+    .news > summary, .background > details > summary {
+      font-size: 18px; min-height: 54px; letter-spacing: -.015em;
+    }
+    .news > details {
+      margin-left: 3px; padding-left: 16px;
+      border: 0; border-left: 2px solid var(--accent);
+    }
+    .news > details:last-child { margin-bottom: 20px; }
+    .news > details + details > summary { border-top: 1px solid var(--line); }
+    .news > details > summary { min-height: 44px; font-size: 15px; }
+    .news strong { font-weight: 500; }
     details { border-top: 1px solid var(--line); }
     summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 47px; cursor: pointer; list-style: none; font-weight: 600; font-size: 17px; }
     summary::-webkit-details-marker { display: none; }
-    summary::after { content: "+"; font-weight: 400; font-size: 20px; color: var(--blue); }
-    details[open] > summary::after { content: "−"; }
-    summary:hover { color: var(--blue); }
-    summary small { color: var(--blue); margin-left: 7px; font-size: 13px; font-weight: 500; }
-    .updates { margin: 0; padding: 0 0 18px; list-style: none; display: grid; gap: 13px; }
-    .updates li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 10px; font-size: 15px; line-height: 1.5; }
+    summary::after {
+      content: ""; flex: none; width: 8px; height: 8px; margin: 0 6px 4px 12px;
+      border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg);
+    }
+    details[open] > summary::after { transform: rotate(225deg); margin-bottom: -4px; }
+    .news > details > summary::after { width: 6px; height: 6px; }
+    summary:hover { color: var(--accent); }
+    summary small { color: var(--accent); margin-left: 7px; font-size: 13px; font-weight: 500; }
+    .updates { margin: 0; padding: 0 0 18px; list-style: none; display: grid; gap: 10px; }
+    .updates li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 7px; font-size: 14px; line-height: 1.55; }
     time { color: var(--muted); font-size: 13px; padding-top: 2px; }
-    .background { margin-top: 24px; font-size: 15px; }
-    .background summary { font-size: 16px; }
+    .background { border-bottom: 1px solid var(--line); font-size: 15px; }
     .background p { margin: 0 0 16px; }
     .muted { color: var(--muted); }
     .panel { scroll-margin-top: 20px; }
@@ -165,22 +94,43 @@
       .position { margin-top: 0; }
       .profile { font-size: 13.5px; }
       .profile p { margin-bottom: 8px; }
-      .profile br { display: none; }
+      .pronunciation { margin-top: 0; }
+      .school { font-size: 16px; }
       .links { padding-top: 5px; }
       h2 { font-size: 21px; }
+    }
+    @media (max-width: 520px) {
+      .profile { display: contents; }
+      .identity { grid-column: 2; }
+      .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 14px; }
+      .links a { gap: 5px; }
+      .email-text { width: 100%; margin-bottom: 4px; }
+      .news > details { padding-left: 12px; }
     }
     @media (pointer: coarse) {
       nav a, .links a { min-height: 44px; display: flex; align-items: center; }
     }
   </style>
+  .funding-status {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #bf5700;
+  margin: 4px 0 14px;
+}
+
+.funding-status.completed {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #e1e3e5;
+}
+  
 </head>
 <body>
   <header>
     <div class="wrap mast">
-      <div>
-        <h1><a href="#home">Xinming Zhou <span lang="zh">周歆茗</span></a></h1>
-        <p class="pronunciation">/ɕín.mǐŋ/ &nbsp;·&nbsp; SHEEN-ming</p>
-      </div>
+      <h1><a href="#home">Xinming Zhou</a></h1>
       <nav aria-label="Main navigation">
         <a href="#home" aria-current="page">Home</a>
         <a href="research.html">Research</a>
@@ -195,16 +145,21 @@
     <aside id="contact" aria-label="Contact and profiles">
       <img class="portrait" src="headshot.jpg" alt="Xinming Zhou" width="210" height="235">
       <div class="profile">
-        <p class="position"><strong>Ph.D. Student</strong>Speech, Language, and <br>Hearing Sciences</p>
-        <p>The University of Texas <br>at Austin</p>
+        <div class="identity">
+          <p class="pronunciation"><span lang="zh">周歆茗</span> · SHEEN-ming</p>
+          <p class="position">
+            Ph.D. Student, Speech, Language, and Hearing Sciences
+          </p>
+          <p class="school">The University of Texas at Austin</p>
+        </div>
         <ul class="links">
           <li class="email-text">
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="2" y="5" width="20" height="14" rx="2"/>
-    <path d="m3 6 9 7 9-7"/>
-  </svg>
-  <span>xinming dot zhou at austin dot utexas dot edu</span>
-</li>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="2"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+            <span>xinming dot zhou at austin dot utexas dot edu</span>
+          </li>
           
           <li><a href="https://scholar.google.com/citations?user=wLqK3e4AAAAJ&amp;hl=en" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9 12 4 23 9 12 14Z M5 11v6q7 5 14 0v-6M22 10v7"/></svg>
@@ -237,11 +192,53 @@
           Alongside my doctoral studies, I am pursuing clinical training in audiology. I am particularly interested in improving clinical assessment of speech-in-noise difficulties.
         </p>
 
+        <div class="background">
+          <details id="education">
+            <summary>Education</summary>
+            <p><strong>Ph.D., Speech, Language, and Hearing Sciences</strong><br>The University of Texas at Austin, 2024–present</p>
+            <p><strong>M.S., Neuroscience and Education</strong><br>Teachers College, Columbia University, 2022–2024</p>
+            <p><strong>B.A., Cognitive Science, magna cum laude</strong><br>Minor in Neuroscience<br>University of Connecticut, 2018–2022</p>
+          </details>
 
-        <section class="news" id="education-news" aria-labelledby="news-title">
-          <h2 id="news-title">Recent News</h2>
-          <!-- Add new years above older ones. Keep "open" on the newest year only. -->
-          <details open>
+
+          <details id="funding">
+  <summary>Research Funding</summary>
+
+  <h3 class="funding-status">Current &amp; Upcoming</h3>
+
+  <p>
+    <a href="https://www.tshfoundation.org/Awards/Research-Grants/Elisabeth-Wiig-Doctoral-Student-Research-Fund">
+      Elisabeth Wiig Doctoral Student Research Grant
+    </a> (Feb. 2027–Feb. 2029)<br>
+    <em>What helps musicians with hearing loss understand speech in noise?
+    The role of memory</em><br>
+    Principal Investigator · Texas Speech-Language-Hearing Foundation · $1,500
+  </p>
+
+  <p>
+    <a href="https://uthealthcomm.org/research/health-communication-scholars-program">
+      Health Communication Scholars Program
+    </a> (Jun. 2026–Jun. 2027)<br>
+    <em>I hear you: Examining communication strategies and settings
+    to strengthen trust and understanding in older adults with hearing loss</em><br>
+    Principal Investigator · Center for Health Communication, UT Austin · $2,500
+  </p>
+
+  <h3 class="funding-status completed">Completed</h3>
+
+  <p>
+    <a href="https://braincognitivesciences.institute.uconn.edu/tag/undergraduate-research-awards/">
+      Undergraduate Summer Research Award
+    </a> (2021–2022)<br>
+    <em>How prior experience shapes accent adaptation</em><br>
+    Principal Investigator · UConn Institute for the Brain and Cognitive Sciences · $5,000
+  </p>
+</details>
+        
+        <details class="news" id="education-news">
+          <summary id="news-title">Recent News</summary>
+          <!-- Each year opens independently inside Recent News. -->
+          <details>
             <summary><span>2027 <small>Upcoming</small></span></summary>
             <ul class="updates">
               <li><time datetime="2027-02">Feb</time>
@@ -266,43 +263,23 @@
               </li>
               <li><time datetime="2026-07">Jul</time>
                 <div>I gave a flash talk on L2-accented speech perception at the <a href="https://cognitivesciencesociety.org/wp-content/uploads/2026/07/Podium-CogSci-2026-program-v106.pdf">Cognitive Science Society annual meeting</a>.</div>
-              </li>
-              <li><time datetime="2026-07">Jul</time>
+              
                 <div>I received the <a href="https://www.audiology.org/congratulations-to-our-2026-scholarship-recipients/">Sadanand Singh Memorial Scholarship</a> from the American Academy of Audiology Foundation.</div>
-              </li>
-              <li><time datetime="2026-07">Jul</time>
+              
                 <div>I received ASHA’s <a href="https://www.asha.org/students/arta-award-recipients/">Audiology/Hearing Science Research Travel Award</a>.</div>
               </li>
               <li><time datetime="2026-05">May</time>
-                <div>Our <a href="https://doi.org/10.1044/2026_JSLHR-26-00061">systematic review of sleep and speech perceptual learning</a> was accepted by <em>JSLHR</em>.</div>
+                <div>My first-authored <a href="https://doi.org/10.1044/2026_JSLHR-26-00061">systematic review of sleep and speech perceptual learning</a> was accepted by <em>JSLHR</em>.</div>
               </li>
               <li><time datetime="2026-03">Mar</time>
                 <div>The Health Communication Scholars Program funded my study of communication and trust in older adults with hearing loss.</div>
               </li>
               <li><time datetime="2026-02">Feb</time>
-                <div>I received UT Austin’s 2026–2027 Outstanding Graduate Research Fellowship.</div>
+                <div>I received UT Austin’s 2026–2027 <a href="https://graduate.utexas.edu/funding/fellowships/grad-school/continuing">Outstanding Graduate Research Fellowship</a>.</div>
               </li>
             </ul>
           </details>
-        </section>
-
-        <div class="background">
-          <details id="education">
-            <summary>Education</summary>
-            <p><strong>Ph.D., Speech, Language, and Hearing Sciences</strong><br>The University of Texas at Austin, 2024–present</p>
-            <p><strong>M.S., Neuroscience and Education</strong><br>Teachers College, Columbia University, 2022–2024</p>
-            <p><strong>B.A., Cognitive Science, magna cum laude</strong><br>Minor in Neuroscience<br>University of Connecticut, 2018–2022</p>
-          </details>
-          <details id="funding">
-            <summary>Research Funding</summary>
-            <p><a href="https://uthealthcomm.org/research/health-communication-scholars-program">Health Communication Scholars Program</a> (2026–2027)<br>
-              <em>I hear you: Examining communication strategies and settings to strengthen trust and understanding in older adults with hearing loss</em><br>
-              Principal Investigator · Center for Health Communication, UT Austin · $2,500</p>
-            <p><a href="https://braincognitivesciences.institute.uconn.edu/tag/undergraduate-research-awards/">Undergraduate Summer Research Award</a> (2021–2022)<br>
-              <em>How prior experience shapes accent adaptation</em><br>
-              Principal Investigator · UConn Institute for the Brain and Cognitive Sciences · $5,000</p>
-          </details>
-        </div>
+        </details>
       </section>
 
       <section class="panel" id="publications" aria-labelledby="pub-title">
